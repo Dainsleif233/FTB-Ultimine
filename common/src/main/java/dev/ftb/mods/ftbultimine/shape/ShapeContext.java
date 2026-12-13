@@ -1,5 +1,6 @@
 package dev.ftb.mods.ftbultimine.shape;
 
+import dev.ftb.mods.ftbultimine.config.FTBUltimineServerConfig;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerPlayer;
@@ -16,6 +17,9 @@ public record ShapeContext(ServerPlayer player, BlockPos pos, Direction face, Bl
 	}
 
 	public boolean check(BlockPos pos) {
+		if (FTBUltimineServerConfig.IGNORE_OUTSIDE_WORLD_BORDER.get() && !player.level().getWorldBorder().isWithinBounds(pos)) {
+			return false;
+		}
 		return check(block(pos));
 	}
 }

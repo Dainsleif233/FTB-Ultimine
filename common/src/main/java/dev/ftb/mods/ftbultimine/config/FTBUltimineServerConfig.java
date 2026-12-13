@@ -60,6 +60,9 @@ public interface FTBUltimineServerConfig {
 	BooleanValue CANCEL_ON_BLOCK_BREAK_FAIL = CONFIG.addBoolean("cancel_on_block_break_fail", false)
 			.comment("This is an advanced option, that you better leave alone This will stop ultimining on first block that it can't mine, rather than skipping it.");
 
+	BooleanValue IGNORE_OUTSIDE_WORLD_BORDER = CONFIG.addBoolean("ignore_outside_world_border", false)
+			.comment("When true, blocks outside the world border are skipped when collecting blocks to ultimine");
+
 	BooleanValue REQUIRE_TOOL = CONFIG.addBoolean("require_tool", false)
 			.comment("Require a damageable tool, or an item in the ftbultimine:tools tag, to ultimine.");
 

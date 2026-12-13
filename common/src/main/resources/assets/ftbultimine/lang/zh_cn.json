@@ -34,6 +34,8 @@
 	"ftbultimine.server_settings.prevent_tool_break.tooltip": "如果装备的工具剩余的损耗达到或低于此值，连锁破坏就会停止。将其设置为 0 时，工具就会损坏。",
 	"ftbultimine.server_settings.cancel_on_block_break_fail": "方块破坏失败时取消",
 	"ftbultimine.server_settings.cancel_on_block_break_fail.tooltip": "高级设置：遇到无法破坏的方块时停止挖掘，而不是跳过这些方块",
+	"ftbultimine.server_settings.ignore_outside_world_border": "忽略世界边界外的方块",
+	"ftbultimine.server_settings.ignore_outside_world_border.tooltip": "连锁时跳过位于世界边界之外的方块",
 	"ftbultimine.server_settings.require_tool": "需要将工具转为连锁破坏",
 	"ftbultimine.server_settings.require_tool.tooltip": "玩家必须装备可造成伤害的工具，或 'ftbultimine:tools' 物品标签中的物品",
 	"ftbultimine.server_settings.right_click_axe": "斧：右键单击多个方块",

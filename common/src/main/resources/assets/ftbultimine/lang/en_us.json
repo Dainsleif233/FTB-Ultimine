@@ -37,6 +37,8 @@
 	"ftbultimine.server_settings.prevent_tool_break.tooltip": "Ultimining will stop if the equipped tool has this much damage or less remaining. Setting this to 0 allows tools to break.",
 	"ftbultimine.server_settings.cancel_on_block_break_fail": "Cancel on Block Break Failure",
 	"ftbultimine.server_settings.cancel_on_block_break_fail.tooltip": "Advanced setting: stop digging if unbreakable blocks are encountered instead of skipping over those blocks",
+	"ftbultimine.server_settings.ignore_outside_world_border": "Ignore Blocks Outside World Border",
+	"ftbultimine.server_settings.ignore_outside_world_border.tooltip": "Skip blocks outside the world border when collecting blocks to ultimine",
 	"ftbultimine.server_settings.require_tool": "Require Tool to Ultimine",
 	"ftbultimine.server_settings.require_tool.tooltip": "Players must have a damageable tool equipped, or an item in the 'ftbultimine:tools' item tag",
 	"ftbultimine.server_settings.right_click_axe": "Axe: Right-Click multiple blocks",
